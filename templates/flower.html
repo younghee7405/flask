@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>아름다운 꽃집</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .flower-hero {
+            /* 배경 이미지 대신, 스크린샷과 유사하게 첫 번째 메인 이미지를 넣겠습니다. */
+            /* 이전 버전처럼 배경 이미지를 넣고 싶다면, 아래 주석 처리된 코드를 사용하세요. */
+            /* background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('{{ url_for('static', filename='rose.jpg') }}'); */
+            /* background-size: cover; */
+            /* background-position: center; */
+            /* color: white; */
+            /* padding: 120px 0; */
+            /* text-align: center; */
+
+            text-align: center;
+            padding: 50px 0; /* 메인 이미지 상단 여백 조절 */
+        }
+        .flower-hero img {
+            max-width: 80%; /* 이미지 크기 조절 */
+            height: auto;
+            border-radius: 8px; /* 모서리 둥글게 */
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* 그림자 효과 */
+        }
+        .card-img-top {
+            width: 100%;
+            height: 200px; /* 카드 이미지 높이 고정 */
+            object-fit: cover; /* 이미지가 카드에 꽉 차도록 */
+            border-top-left-radius: calc(0.25rem - 1px);
+            border-top-right-radius: calc(0.25rem - 1px);
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container">
+            <a class="navbar-brand" href="/">MyFlaskSite</a>
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                    <a class="nav-link" href="/">홈</a>
+                </li>
+            </ul>
+            <form class="d-flex">
+                <input class="form-control me-2" type="search" placeholder="검색" aria-label="Search">
+                <button class="btn btn-outline-success" type="submit">검색</button>
+            </form>
+        </div>
+    </nav>
+
+    <header class="flower-hero">
+        <div class="container">
+            <img src="{{ url_for('static', filename='rose.jpg') }}" alt="메인 장미 꽃다발">
+            <h1 class="display-3 mt-4">일상에 향기를 더하는 꽃집</h1>
+            <p class="lead">당신의 소중한 순간을 꽃과 함께하세요.</p>
+        </div>
+    </header>
+
+    <section class="container my-5">
+        <div class="text-center mb-5">
+            <h2>오늘의 추천 꽃</h2>
+        </div>
+        <div class="row text-center">
+            <div class="col-md-4">
+                <div class="card mb-4">
+                    <img src="{{ url_for('static', filename='tulips.jpg') }}" class="card-img-top" alt="튤립 꽃다발">
+                    <div class="card-body">
+                        <h4 class="card-title">튤립</h4>
+                        <p class="card-text">설레는 마음을 담아 선물할 때 가장 좋은 꽃입니다.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card mb-4">
+                    <img src="{{ url_for('static', filename='baby_breath.jpg') }}" class="card-img-top" alt="안개꽃 꽃다발">
+                    <div class="card-body">
+                        <h4 class="card-title">안개꽃</h4>
+                        <p class="card-text">맑은 마음을 상징하며 다른 꽃과 함께하면 더욱 빛납니다.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card mb-4">
+                    <img src="{{ url_for('static', filename='rose.jpg') }}" class="card-img-top" alt="장미 꽃다발">
+                    <div class="card-body">
+                        <h4 class="card-title">장미</h4>
+                        <p class="card-text">변치 않는 사랑을 의미하며 모두에게 사랑받는 꽃입니다.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-center py-4 bg-light">
+        <p>&copy; 2024 Bloom & Petal Flower Shop. All rights reserved.</p>
+    </footer>
+</body>
+</html>

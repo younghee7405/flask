@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title }}</title> <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .hero-section {
+            background: #f8f9fa;
+            padding: 100px 0;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">MyFlaskSite</a>
+        </div>
+    </nav>
+
+    <header class="hero-section">
+        <div class="container">
+            <h1 class="display-4">반갑습니다, {{ user_name }}님!</h1>
+            <p class="lead">Flask를 활용한 멋진 랜딩 페이지에 오신 것을 환영합니다.</p>
+            <hr class="my-4">
+            <p>이 페이지는 Jinja2 템플릿 엔진을 통해 동적으로 생성되었습니다.</p>
+            <a class="btn btn-primary btn-lg" href="/flower" role="button">더 알아보기</a>
+        </div>
+    </header>
+
+    <section class="container my-5">
+        <div class="row">
+            <div class="col-md-4">
+                <h3>가벼운 무게</h3>
+                <p>Flask는 마이크로 프레임워크로, 필요한 기능만 골라 쓸 수 있어 매우 빠릅니다.</p>
+            </div>
+            <div class="col-md-4">
+                <h3>강력한 확장성</h3>
+                <p>다양한 라이브러리를 통해 데이터베이스, 인증 기능을 손쉽게 추가합니다.</p>
+            </div>
+            <div class="col-md-4">
+                <h3>쉬운 학습</h3>
+                <p>파이썬 기초만 알면 누구나 빠르게 웹 서비스를 구축할 수 있습니다.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-center py-4 border-top">
+        <p>&copy; 2024 My Flask App. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
